@@ -21,6 +21,7 @@ SQL analysis of AML patient clinical data obtained from The Cancer Genome Atlas 
 ---
 
 ## Repository Structure
+```
 tcga-aml-patient-analysis/
   README.md
   data_cleaning/
@@ -40,6 +41,7 @@ data_analysis/
     05_avg_survival_by_fab_morphology.sql
     06_above_avg_follow_up.sql
     07_rank_by_age_per_fab_group.sql
+```
 
 --- 
 
